@@ -6,13 +6,11 @@
        title="Tutoriales" id="Start-Page" help-id="Section-Starting-Page">
 
     <section-starting-page>
-        <title>Tutoriales</title>
-        <description>
-            Bienvenido al sitio de tutoriales para la materia 72.31 Programación Imperativa.
-        </description>
+        <title>Programación Imperativa</title>
+        <description>72.31 · Tutoriales</description>
 
         <spotlight>
-            <a href="gcc-index.md" type="start"
+            <a href="gcc-index.md" type="install"
                summary="En macOS, Linux y Windows">Instalación de GCC y CLion</a>
             <a href="clion-pampero.md" type="cloud"
                summary="Desarrollo utilizando un entorno remoto">Uso de CLion con Pampero</a>
@@ -20,21 +18,21 @@
 
         <primary>
             <title>VS Code</title>
-            <a href="vscode.md" type="library"
+            <a href="vscode.md" type="computer"
                summary="Para todos los sistemas operativos">Instalación y uso de VS Code con GCC</a>
-            <a href="vscode-terminal.md" type="library"
+            <a href="vscode-terminal.md" type="keyboard"
                summary="Cómo abrir la terminal">Uso de la terminal integrada en VS Code</a>
-            <a href="vs-code-docker.md" type="library"
+            <a href="vs-code-docker.md" type="container"
                summary="Para todos los sistemas operativos">Instalación y uso de VS Code con Docker</a>
-            <a href="wsl-vs-code.md" type="library"
+            <a href="wsl-vs-code.md" type="cross-platform"
                summary="Exclusivo para Windows">Instalación y uso de VS Code con WSL</a>
         </primary>
 
         <secondary>
             <title>Otros Tutoriales</title>
-            <a href="wsl.md" type="library"
+            <a href="wsl.md" type="folder"
                summary="Usando el explorador o la terminal">Pasaje de archivos entre WSL y Windows</a>
-            <a href="cmake.md" type="library"
+            <a href="cmake.md" type="settings"
                summary="Para generar varios ejecutables en un mismo proyecto">Uso de CMakeLists.txt</a>
         </secondary>
 
