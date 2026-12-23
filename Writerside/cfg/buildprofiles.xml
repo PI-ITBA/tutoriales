@@ -5,6 +5,7 @@
     <variables>
         <primary-color>#ec008c</primary-color>
         <custom-css>custom.css</custom-css>
+        <offline-docs>true</offline-docs>
         <custom-favicons>favicon.png</custom-favicons>
         <header-logo>logo.png</header-logo>
         <product-web-url>https://github.com/PI-ITBA/2026_02/issues</product-web-url>
